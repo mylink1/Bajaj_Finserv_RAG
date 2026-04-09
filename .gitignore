@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Database
+chroma_db/
+
+# IDE files
+.idea/
+.vscode/
+
+# Environment variables
+.env

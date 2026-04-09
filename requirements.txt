@@ -1,0 +1,24 @@
+# Core Web Frameworks
+fastapi
+uvicorn[standard]
+streamlit
+
+# LlamaIndex Core & Integrations
+llama-index
+llama-index-embeddings-huggingface
+llama-index-llms-google-genai
+llama-index-vector-stores-chroma
+
+# Core Libraries & Utilities
+pydantic
+python-dotenv
+requests
+sentence-transformers
+
+# Document Loaders
+pypdf
+python-docx
+unstructured[local-inference]
+
+# Vector Stores
+chromadb
